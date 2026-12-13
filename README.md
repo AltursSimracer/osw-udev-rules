@@ -16,7 +16,7 @@ Universal plug-and-play `udev` permission and `hid-universal-pidff` auto-binding
 ## Quick Installation / Installazione Rapida (1-Click)
 
 ```bash
-git clone https://github.com
+git clone https://https://github.comAltursSimracer/osw-udev-rules.git
 cd osw-udev-rules
 ./install.sh
 ```
@@ -30,5 +30,5 @@ To remove the rules cleanly at any time:
 
 ## Support the Project / Supporta il Progetto
 
-[![Ko-fi](https://shields.io)](https://ko-fi.com)
-[![PayPal](https://shields.io)](https://paypal.me)
+[![Ko-fi](https://img.shields.io/badge/Support%20on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/alturs)
+[![PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.me/Alturs329)
