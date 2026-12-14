@@ -32,3 +32,11 @@ To remove the rules cleanly at any time:
 
 [![Ko-fi](https://img.shields.io/badge/Support%20on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/alturs)
 [![PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.me/Alturs329)
+
+---
+
+## Credits & Community Acknowledgements / Ringraziamenti
+
+Special thanks to **Tomasz Pakuła** and **Oleg Makarenko (`JacKeTUs`)**, maintainers of `hid-universal-pidff` and `linux-steering-wheels`, for bringing modern Direct Drive wheelbase and HID Force Feedback support to the mainline Linux kernel.
+
+Un ringraziamento speciale a **Tomasz Pakuła** e **Oleg Makarenko (`JacKeTUs`)**, manutentori di `hid-universal-pidff` e `linux-steering-wheels`, per aver portato il supporto nativo alle basi Direct Drive e al Force Feedback HID nel kernel Linux.
