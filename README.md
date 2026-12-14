@@ -16,7 +16,7 @@ Universal plug-and-play `udev` permission and `hid-universal-pidff` auto-binding
 ## Quick Installation / Installazione Rapida (1-Click)
 
 ```bash
-git clone https://https://github.comAltursSimracer/osw-udev-rules.git
+git clone https://github.com/AltursSimracer/osw-udev-rules.git
 cd osw-udev-rules
 ./install.sh
 ```

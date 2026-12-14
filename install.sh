@@ -7,7 +7,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 echo "=== Installazione OpenSimWheel Linux Sim-Racing udev Rules ==="
 
 CMD="install -m 644 '$SCRIPT_DIR/rules/99-opensimwheel-devices.rules' /etc/udev/rules.d/ && \
-     install -m 644 '$SCRIPT_DIR/rules/98-pxn-vd10-pidff.rules' /etc/udev/rules.d/ && \
+     rm -f /etc/udev/rules.d/98-pxn-vd10-pidff.rules && \
      udevadm control --reload-rules && \
      udevadm trigger --subsystem-match=input --subsystem-match=hidraw --subsystem-match=tty"
 

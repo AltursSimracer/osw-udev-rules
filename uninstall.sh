@@ -1,5 +1,20 @@
 #!/usr/bin/env bash
+# Copyright (C) 2026 Alex (OpenSimWheel)
+# SPDX-License-Identifier: GPL-3.0-or-later
 set -e
-CMD="rm -f /etc/udev/rules.d/99-opensimwheel-devices.rules /etc/udev/rules.d/98-pxn-vd10-pidff.rules && udevadm control --reload-rules"
-if [ "$EUID" -eq 0 ]; then bash -c "$CMD"; else sudo bash -c "$CMD"; fi
-echo "[OK] Regole udev OpenSimWheel rimosse."
+
+echo "=== Rimozione OpenSimWheel Linux Sim-Racing udev Rules ==="
+
+CMD="rm -f /etc/udev/rules.d/99-opensimwheel-devices.rules /etc/udev/rules.d/98-pxn-vd10-pidff.rules && \
+     udevadm control --reload-rules && \
+     udevadm trigger --subsystem-match=input --subsystem-match=hidraw --subsystem-match=tty"
+
+if [ "$EUID" -eq 0 ]; then
+    bash -c "$CMD"
+elif [ -n "${DISPLAY:-}${WAYLAND_DISPLAY:-}" ] && command -v pkexec >/dev/null 2>&1; then
+    pkexec bash -c "$CMD" || sudo bash -c "$CMD"
+else
+    sudo bash -c "$CMD"
+fi
+
+echo "[OK] Regole udev rimosse correttamente."
